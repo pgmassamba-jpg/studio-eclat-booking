@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Studio Éclat — Réservation",
-  description: "Réservez votre moment beauté en toute simplicité."
+  title: "Votre Moment Beauté — Réservation",
+  description: "Réservez votre soin des mains et des pieds en ligne."
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
